@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@theme { --color-ink:#14233b; --color-paper:#f7f8fa; --color-maroon:#7a1f2b; --color-line:#d5dae3; }
+body { @apply bg-paper text-ink antialiased; }
+:focus-visible { outline: 3px solid var(--color-maroon); outline-offset: 2px; }
